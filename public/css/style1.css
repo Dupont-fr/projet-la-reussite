@@ -1,0 +1,12 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+    color: white;
+}
+p, li{
+    font-size: 30px;
+    color: white;
+}
+body{
+    background-color: black;
+}
